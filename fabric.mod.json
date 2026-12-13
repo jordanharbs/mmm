@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "jordyclient",
+  "version": "${version}",
+  "name": "Jordy Client",
+  "description": "DonutSMP payment alerts, auction highest-bid tracker, custom HUD text, and timers.",
+  "authors": ["jordynz"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.jordynz.jordyclient.JordyClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
